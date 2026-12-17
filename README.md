@@ -47,7 +47,6 @@ Record, relive &amp; share group rides.
 🔀 PR opened in `lefttosolve2/open-math-agents`
 🔀 PR closed in `lefttosolve2/open-math-agents`
 🍴 Forked `lefttosolve2/open-math-agents`
-⬆️ Pushed 0 commits to `rodriveiga01/freebuff`
 <!-- ACTIVITY:END -->
 
 <!-- BLOG:START -->
